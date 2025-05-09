@@ -16,3 +16,10 @@
 # 
 1. 类快速提取成接口快捷键Ctrl+R+I
 1. 插入外部代码快捷键Ctrl+K+S
+1. ?.	：空条件运算符，如果操作的对象是 null，则整个表达式会短路返回 null
+	string str = class1?.class2?.property;
+	如果class1是null，则直接返回null；如果class1.class2是null，，则直接返回null
+
+1. ??	：空合并运算符，于定义一个默认值，当左侧的操作数为 null 时，返回右侧的操作数作为替代
+	string str = class1?.class2?.property ?? "Unknown";
+	如果cclass1?.class2?.property 是null，则直接返回Unknown
