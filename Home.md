@@ -23,3 +23,4 @@
 1. ??	：空合并运算符，于定义一个默认值，当左侧的操作数为 null 时，返回右侧的操作数作为替代
 	string str = class1?.class2?.property ?? "Unknown";
 	如果cclass1?.class2?.property 是null，则直接返回Unknown
+1. _符号是弃源，丢弃返回值，也就无法获取异步内的异常，而且进不去异步内的断点，可以用来做一发即忘
