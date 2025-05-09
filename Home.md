@@ -1,4 +1,4 @@
-[CallerMemberName]属性用于自动获取调用方法的成员名称。当一个方法参数被标记为[CallerMemberName]时，编译器会自动生成代码，将调用该方法的成员（如方法名或属性名）传递给该参数。这在日志记录和调试中非常有用，因为它可以自动记录调用代码的位置，而无需手动传递方法名。
+# [CallerMemberName]属性用于自动获取调用方法的成员名称。当一个方法参数被标记为[CallerMemberName]时，编译器会自动生成代码，将调用该方法的成员（如方法名或属性名）传递给该参数。这在日志记录和调试中非常有用，因为它可以自动记录调用代码的位置，而无需手动传递方法名。
 ```
    protected async Task<T> InvokeMethod<T>([CallerMemberName] string methodName = "", params object[] parameters)
    {
@@ -13,3 +13,6 @@
        return result.Data;
    }
 ```
+# 
+1. 类快速提取成接口快捷键Ctrl+R+I
+1. 插入外部代码快捷键Ctrl+K+S
