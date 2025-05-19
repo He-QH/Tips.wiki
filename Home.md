@@ -23,6 +23,7 @@
 1. ??	：空合并运算符，于定义一个默认值，当左侧的操作数为 null 时，返回右侧的操作数作为替代
 	string str = class1?.class2?.property ?? "Unknown";
 	如果cclass1?.class2?.property 是null，则直接返回Unknown
+1. !    ：用于告诉编译器“这个值此时不会为 null
 1. _符号是弃源，丢弃返回值，也就无法获取异步内的异常，而且进不去异步内的断点，可以用来做一发即忘
 1. type.IsAssignableFrom(Type type):  a的类型是否可以由b进行赋值，a是b的基类或者接口，a的类型和b的类型相同，这两种情况可以赋值。  反射中使用两个不同类型的类的属性进行相互赋值时用得到。
 1. Enumerable.Range(int start, int count) 会返回一个 IEnumerable<int>，表示从 start 开始的 count 个连续整数
