@@ -33,6 +33,11 @@
 1. Random.Shared.NextDouble()：返回一个介于 0.0 和 1.0 之间的随机浮点数
 1. Random.Shared.Next(array.Length)从 0 到 array.Length - 1 的范围内生成一个随机整数（包含 0，不包含 array.Length）
 
+
+### 用名称创建类库对象
+1. var assembly  = Assembly.LoadFile(@"C:\IntelligentMachine\HardWare\HwMotion.dll");//加载类库
+1. dmc = Activator.CreateInstance(assembly.GetType("命名空间名.类名"));//创建实例
+
 ## 项目目录
 ### bin 目录
 用来存放编译的结果。（ bin是二进制binrary的英文缩写，因为最初C编译的程序文件都是二进制文件 ）编译的结果，有 Debug 和 Release 两个版本，分别对应的文件夹为bin/Debug和bin/Release，这个文件夹是默认的输出路径。　　　　（我们可以通过：项目属性—>配置属性—>输出路径来进行修改）
