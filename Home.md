@@ -33,10 +33,11 @@
 1. Random.Shared.NextDouble()：返回一个介于 0.0 和 1.0 之间的随机浮点数
 1. Random.Shared.Next(array.Length)从 0 到 array.Length - 1 的范围内生成一个随机整数（包含 0，不包含 array.Length）
 
-
+## 反射
 ### 用名称创建类库对象
 1. var assembly  = Assembly.LoadFile(@"C:\IntelligentMachine\HardWare\HwMotion.dll");//加载类库
 1. dmc = Activator.CreateInstance(assembly.GetType("命名空间名.类名"));//创建实例
+1. subType.IsSubclassOf(baseType):用于判断一个类型是否是另一个类型的子类，这个方法不适用于接口的判断
 
 ## 项目目录
 ### bin 目录
