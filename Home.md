@@ -38,6 +38,7 @@
 1. var assembly  = Assembly.LoadFile(@"C:\IntelligentMachine\HardWare\HwMotion.dll");//加载类库
 1. dmc = Activator.CreateInstance(assembly.GetType("命名空间名.类名"));//创建实例
 1. subType.IsSubclassOf(baseType):用于判断一个类型是否是另一个类型的子类，这个方法不适用于接口的判断
+2. 对象/实例.GetType()：对象的实际运行时类型（即最底层的子类类型）
 
 ## 项目目录
 ### bin 目录
