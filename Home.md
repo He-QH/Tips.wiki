@@ -16,6 +16,7 @@
 
 1. 类快速提取成接口快捷键Ctrl+R+I
 1. 插入外部代码快捷键Ctrl+K+S
+1. 自动删除空行功能：按Ctrl+H（Ctrl+F）调出替换窗口，  在搜索栏输入 ^\s*$   替换栏留空，选择正则表达式，然后全部替换
 1. ?.	：空条件运算符，如果操作的对象是 null，则整个表达式会短路返回 null
 	string str = class1?.class2?.property;
 	如果class1是null，则直接返回null；如果class1.class2是null，，则直接返回null
