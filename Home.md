@@ -33,6 +33,7 @@
 1. Random.Shared.Next(min, max)：生成一个在特定范围内的随机整数
 1. Random.Shared.NextDouble()：返回一个介于 0.0 和 1.0 之间的随机浮点数
 1. Random.Shared.Next(array.Length)从 0 到 array.Length - 1 的范围内生成一个随机整数（包含 0，不包含 array.Length）
+1. NotifyIcon控件：用于在 系统托盘（任务栏右下角）显示图标，ContextMenu 属性可以添加右键菜单。
 
 ## 反射
 ### 用名称创建类库对象
