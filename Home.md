@@ -35,6 +35,7 @@
 1. Random.Shared.Next(array.Length)从 0 到 array.Length - 1 的范围内生成一个随机整数（包含 0，不包含 array.Length）
 1. NotifyIcon控件：用于在 系统托盘（任务栏右下角）显示图标，ContextMenu 属性可以添加右键菜单。
 1. winform不同项目间窗体复制：将winform窗体的三个文件.cs,Designer.cs,resx全部拷贝到新的工程中；在新的项目中添加现有文件，但是只添加.cs的文件即可，其余的两个文件则自动会被添加进工程中
+1. winform透明自定义颜色：Color.FromArgb(int alpha, int red, int green, int blue)；Alpha 表示颜色的 不透明度，取值范围为 0（完全透明）到 255（完全不透明）
 
 
 ## 反射
