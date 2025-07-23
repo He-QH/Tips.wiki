@@ -1,3 +1,11 @@
+### 框架
+1. 如果项目需要 广泛的兼容性 或 依赖旧系统，.NET Standard 2.0 仍然是更好的选择。而 .NET 8 更适合新项目，尤其是需要高性能、现代化特性的场景。
+1. .NET 8.0：是一个具体的 .NET 实现，支持跨平台开发，并且包含了最新的语言特性和API。可以用来构建各种类型的应用程序，包括Web应用、桌面应用、移动应用、云服务等。
+
+1. .NET Standard 2.0：不是一个具体的 .NET 实现，而是一个 API 规范。定义了一组所有实现该标准的 .NET 平台都必须支持的API。它的目的是提供一种方式，使得库可以在不同的 .NET 实现之间共享。主要用于创建库（Library），这些库可以在多个 .NET 实现中使用，如 .NET Core 和 .NET Framework。
+
+1. .NET Framework 4.6.2是一个具体的 .NET 实现，不支持跨平台，语言特性和API也都比较旧。
+
 ### [CallerMemberName]属性用于自动获取调用方法的成员名称。当一个方法参数被标记为[CallerMemberName]时，编译器会自动生成代码，将调用该方法的成员（如方法名或属性名）传递给该参数。这在日志记录和调试中非常有用，因为它可以自动记录调用代码的位置，而无需手动传递方法名。
 ```
    protected async Task<T> InvokeMethod<T>([CallerMemberName] string methodName = "", params object[] parameters)
