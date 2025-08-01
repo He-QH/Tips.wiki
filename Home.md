@@ -1,3 +1,9 @@
+### 公共属性在外部只读，内部可设置。
+ public string Name
+ {
+     get;
+     internal set;
+ }
 ### Invalidate() 
 1. 标记控件的某个区域为“无效”，并触发该控件的重绘（即触发 Paint 事件），系统会在适当的时候调用 OnPaint() 方法来重新绘制该区域。
 ```
