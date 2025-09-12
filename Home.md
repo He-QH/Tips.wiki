@@ -16,6 +16,55 @@ public static class 扩展类名
 ### 循环依赖和懒加载
 1. 两个类型互相依赖（循环依赖），都在构造函数中注入对方服务，就会出现双方都无法创建对象
 1. 使用懒加载，Lazy<T>   不立即解析内部对象，调用时才会去创建或获取 
+```
+public class A
+{
+    private readonly IServiceProvider _serviceProvider;
+    
+    // 方法1：使用 Lazy<T>
+    private readonly Lazy<B> _lazyB;
+    
+    // 方法2：手动双重检查锁定所需的字段
+    private B _bInstance;
+    private bool _isInitialized = false;
+    private readonly object _lock = new object();
+
+    public A(IServiceProvider serviceProvider)
+    {
+        _serviceProvider = serviceProvider;
+        
+        // 初始化 Lazy<T>
+        _lazyB = new Lazy<B>(() => _serviceProvider.GetRequiredService<B>());
+    }
+
+    // 方法1：使用 Lazy<T> 的实现
+    private B GetBWithLazy()
+    {
+        return _lazyB.Value;
+    }
+
+    // 方法2：手动双重检查锁定的实现
+    private B GetBWithManualLock()
+    {
+        if (!_isInitialized)
+        {
+            lock (_lock)
+            {
+                if (!_isInitialized)
+                {
+                    _bInstance = _serviceProvider.GetRequiredService<B>();
+                    _isInitialized = true;
+                    
+                    // 添加内存屏障，确保写入对其他线程立即可见
+                    Thread.MemoryBarrier();
+                }
+            }
+        }
+        return _bInstance;
+    }
+}
+
+```
 ### 序列化——反序列化问题点
 1. 参数类如果构造函数中有对 引用类型（List）属性初始化赋值
 
